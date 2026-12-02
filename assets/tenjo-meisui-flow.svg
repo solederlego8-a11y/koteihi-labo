@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168" viewBox="0 0 800 168" role="img" aria-label="天上の明水の解約までの流れ">
+  <rect x="0" y="0" width="800" height="168" fill="#ffffff"/>
+  <text x="400" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#2b4c7e">申し込みから解約までの流れ（2026年10月11日以降の新規レンタル契約）</text>
+  <g font-size="13" fill="#333333">
+    <rect x="10" y="48" width="180" height="100" rx="8" fill="#eef3f9" stroke="#2b4c7e"/>
+    <text x="100" y="74" text-anchor="middle" font-weight="bold" fill="#2b4c7e">1. 申し込む</text>
+    <text x="100" y="96" text-anchor="middle">水＋サーバーを</text>
+    <text x="100" y="114" text-anchor="middle">選んで契約</text>
+    <text x="100" y="132" text-anchor="middle">初回契約は2年間</text>
+    <rect x="210" y="48" width="180" height="100" rx="8" fill="#eef3f9" stroke="#2b4c7e"/>
+    <text x="300" y="74" text-anchor="middle" font-weight="bold" fill="#2b4c7e">2. 定期配送</text>
+    <text x="300" y="96" text-anchor="middle">余ったらスキップ</text>
+    <text x="300" y="114" text-anchor="middle">休止もできる</text>
+    <text x="300" y="132" text-anchor="middle">7日前までに申出</text>
+    <rect x="410" y="48" width="180" height="100" rx="8" fill="#eef3f9" stroke="#2b4c7e"/>
+    <text x="500" y="74" text-anchor="middle" font-weight="bold" fill="#2b4c7e">3. 解約の連絡</text>
+    <text x="500" y="96" text-anchor="middle">当社へ連絡し</text>
+    <text x="500" y="114" text-anchor="middle">返却方法の</text>
+    <text x="500" y="132" text-anchor="middle">案内を受ける</text>
+    <rect x="610" y="48" width="180" height="100" rx="8" fill="#eef3f9" stroke="#2b4c7e"/>
+    <text x="700" y="74" text-anchor="middle" font-weight="bold" fill="#2b4c7e">4. サーバー返却</text>
+    <text x="700" y="96" text-anchor="middle">違約金・引取手数料</text>
+    <text x="700" y="114" text-anchor="middle">なし</text>
+    <text x="700" y="132" text-anchor="middle">返送料は当社負担</text>
+  </g>
+  <g fill="#2b4c7e">
+    <path d="M192 92 L206 92 L206 86 L218 98 L206 110 L206 104 L192 104 Z"/>
+    <path d="M392 92 L406 92 L406 86 L418 98 L406 110 L406 104 L392 104 Z"/>
+    <path d="M592 92 L606 92 L606 86 L618 98 L606 110 L606 104 L592 104 Z"/>
+  </g>
+</svg>
